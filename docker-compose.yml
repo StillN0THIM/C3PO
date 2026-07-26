@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: c3po
+      POSTGRES_PASSWORD: c3po
+      POSTGRES_DB: c3po
+    ports:
+      - "5432:5432"
+    volumes:
+      - c3po_pg_data:/var/lib/postgresql/data
+
+volumes:
+  c3po_pg_data:
