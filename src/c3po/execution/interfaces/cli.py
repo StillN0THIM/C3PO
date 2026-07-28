@@ -1,3 +1,6 @@
+from c3po.planning.planner import stub_plan
+from c3po.execution.dispatcher import stub_dispatch
+
 def run(goal: str):
     plan = stub_plan(goal)
     for step in plan.steps:
